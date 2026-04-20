@@ -1,0 +1,403 @@
+[16:15:30.559] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:30.569] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:30.577] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:30.577] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:30.694] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:30.700] Optics (fsm) state register: 0x3
+[16:15:30.746] E: Freq set 10820 MHz (last: 11000)... OK
+[16:15:30.748] E: Reflekt start (estimated time: 2500 ms).
+[16:15:33.498] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:33.513] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:33.513] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:33.529] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:33.649] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:33.649] Optics (fsm) state register: 0x3
+[16:15:33.689] E: Freq set 10840 MHz (last: 11000)... OK
+[16:15:33.705] E: Reflekt start (estimated time: 2500 ms).
+[16:15:33.855] PBUF_POOL: 64/67 used, avail:128
+[16:15:36.461] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:36.461] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:36.478] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:36.478] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:36.588] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:36.588] Optics (fsm) state register: 0x3
+[16:15:36.636] E: Freq set 10860 MHz (last: 11000)... OK
+[16:15:36.652] E: Reflekt start (estimated time: 2500 ms).
+[16:15:38.850] PBUF_POOL: 64/67 used, avail:128
+[16:15:39.413] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:39.413] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:39.421] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:39.429] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:39.540] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:39.540] Optics (fsm) state register: 0x3
+[16:15:39.586] E: Freq set 10880 MHz (last: 11000)... OK
+[16:15:39.586] E: Reflekt start (estimated time: 2500 ms).
+[16:15:42.359] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:42.363] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:42.368] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:42.370] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:42.486] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:42.491] Optics (fsm) state register: 0x3
+[16:15:42.539] E: Freq set 10900 MHz (last: 11000)... OK
+[16:15:42.542] E: Reflekt start (estimated time: 2500 ms).
+[16:15:43.842] PBUF_POOL: 64/67 used, avail:128
+[16:15:45.301] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:45.301] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:45.301] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:45.317] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:45.431] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:45.431] Optics (fsm) state register: 0x3
+[16:15:45.477] E: Freq set 10920 MHz (last: 11000)... OK
+[16:15:45.487] E: Reflekt start (estimated time: 2500 ms).
+[16:15:48.249] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:48.249] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:48.256] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:48.264] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:48.378] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:48.378] Optics (fsm) state register: 0x3
+[16:15:48.423] E: Freq set 10940 MHz (last: 11000)... OK
+[16:15:48.433] E: Reflekt start (estimated time: 2500 ms).
+[16:15:48.838] PBUF_POOL: 64/67 used, avail:128
+[16:15:51.196] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:51.196] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:51.207] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:51.209] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:51.321] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:51.337] Optics (fsm) state register: 0x3
+[16:15:51.385] E: Freq set 10960 MHz (last: 11000)... OK
+[16:15:51.387] E: Reflekt start (estimated time: 2500 ms).
+[16:15:53.825] PBUF_POOL: 64/67 used, avail:128
+[16:15:54.152] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:54.157] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:54.165] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:54.167] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:54.277] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:54.282] Optics (fsm) state register: 0x3
+[16:15:54.322] E: Freq set 10980 MHz (last: 11000)... OK
+[16:15:54.322] E: Reflekt start (estimated time: 2500 ms).
+[16:15:57.091] E: Reflekt complete (elapsed time: 2766 ms).
+[16:15:57.091] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:15:57.107] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:15:57.107] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:15:57.220] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:15:57.220] Optics (fsm) state register: 0x3
+[16:15:57.267] E: Freq set 11000 MHz (last: 11000)... OK
+[16:15:57.267] E: Reflekt start (estimated time: 2500 ms).
+[16:15:58.826] PBUF_POOL: 64/67 used, avail:128
+[16:16:00.029] E: Reflekt complete (elapsed time: 2766 ms).
+[16:16:00.044] (Pts = 5942, Sums = 83345, Lsr_T = 30 us)
+[16:16:00.044] Optics: starting reading untill answer (wait for 5000 ms)...
+[16:16:00.044] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:16:00.166] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:16:00.172] Optics (fsm) state register: 0x3
+[16:16:00.172] E: number (152) is finished...
+[16:16:00.172] ########################################
+[16:16:00.172] >>> E mode: infinite
+[16:16:00.172] ### E (153) started, file_id: 6480 ...
+[16:16:00.172] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:16:00.299] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[16:16:00.299] Optics (fsm) state register: 0x3
+[16:16:00.299] Optics is froze, do unfroze...
+[16:16:00.299] Optics: starting check proc (0xEEEE)...
+[16:16:00.315] Optics: starting reading untill success (wait for 0x0000)...
+[16:16:00.315] Modbusm(): >> 01 10 03 EA 00 01 02 EE EE 4E 76
+[16:16:00.426] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:16:00.426] Optics: writing reg: ok...
+[16:16:00.442] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:16:00.555] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[16:16:01.051] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:16:01.163] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[16:16:01.674] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:16:01.787] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:16:01.793] Optics: reading until success.
+[16:16:01.793] Optics: reading reg: ok. (complete)
+[16:16:01.798] Optics: starting write command, code: FROZE_EXIT...
+[16:16:01.802] Modbusm(): >> 01 10 03 EA 00 01 02 55 AE 3D 76
+[16:16:01.921] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:16:01.926] Optics: writing command: ok...
+[16:16:01.929] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:02.040] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:16:03.810] PBUF_POOL: 64/67 used, avail:128
+[16:16:04.033] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:04.144] Modbusm(): << 01 03 02 11 11 74 18 (50 ms)
+[16:16:04.144] Optics: command complete!
+[16:16:04.160] opticsProcess: device unfroze successfully.
+[16:16:04.160] Modbusm(): >> 01 10 04 08 00 06 0C 00 01 00 00 00 03 00 00 00 04 00 00 39 ED
+[16:16:04.272] Modbusm(): << 01 10 04 08 00 06 C0 F9 (50 ms)
+[16:16:04.288] Optics: starting check proc (0xEEEE)...
+[16:16:04.288] Optics: starting reading untill success (wait for 0x0000)...
+[16:16:04.288] Modbusm(): >> 01 10 03 EA 00 01 02 EE EE 4E 76
+[16:16:04.411] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:16:04.418] Optics: writing reg: ok...
+[16:16:04.418] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:16:04.535] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[16:16:05.033] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:16:05.145] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[16:16:05.641] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:16:05.765] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:16:05.770] Optics: reading until success.
+[16:16:05.770] Optics: reading reg: ok. (complete)
+[16:16:05.775] Optics: starting write command, code: MEASURE_CONFIG...
+[16:16:05.780] Modbusm(): >> 01 10 03 EA 00 01 02 33 77 D7 4C
+[16:16:05.897] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:16:05.902] Optics: writing command: ok...
+[16:16:05.904] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:06.018] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:16:08.013] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:08.133] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:08.133] Optics: command accepted.
+[16:16:08.820] PBUF_POOL: 64/67 used, avail:128
+[16:16:10.116] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:10.260] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:12.257] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:12.374] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:13.810] PBUF_POOL: 64/67 used, avail:128
+[16:16:14.369] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:14.480] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:16.486] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:16.605] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:18.602] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:18.718] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:18.809] PBUF_POOL: 64/67 used, avail:128
+[16:16:20.702] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:20.829] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:22.827] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:22.939] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:23.803] PBUF_POOL: 64/67 used, avail:128
+[16:16:24.932] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:25.066] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:27.063] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:27.171] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:28.788] PBUF_POOL: 64/67 used, avail:128
+[16:16:29.176] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:29.284] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:31.283] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:31.394] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:33.402] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:33.514] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:33.785] PBUF_POOL: 64/67 used, avail:128
+[16:16:35.522] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:35.641] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:37.632] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:37.756] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:38.786] PBUF_POOL: 64/67 used, avail:128
+[16:16:39.754] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:39.871] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:41.856] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:41.984] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:43.783] PBUF_POOL: 64/67 used, avail:128
+[16:16:43.984] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:44.102] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:46.099] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:46.213] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:48.214] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:48.340] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:48.780] PBUF_POOL: 64/67 used, avail:128
+[16:16:50.338] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:50.455] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:52.450] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:52.570] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:53.773] PBUF_POOL: 64/67 used, avail:128
+[16:16:54.554] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:54.682] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:56.675] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:56.787] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:16:58.769] PBUF_POOL: 64/67 used, avail:128
+[16:16:58.798] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:16:58.916] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:00.913] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:01.027] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:03.027] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:03.140] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:03.764] PBUF_POOL: 64/67 used, avail:128
+[16:17:05.143] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:05.260] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:07.249] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:07.359] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:08.755] PBUF_POOL: 64/67 used, avail:128
+[16:17:09.371] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:09.491] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:11.475] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:11.606] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:13.603] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:13.713] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:13.745] PBUF_POOL: 64/67 used, avail:128
+[16:17:15.718] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:15.836] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:17.819] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:17.946] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:18.748] PBUF_POOL: 64/67 used, avail:128
+[16:17:19.949] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:20.070] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:22.066] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:22.175] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:23.745] PBUF_POOL: 64/67 used, avail:128
+[16:17:24.179] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:24.299] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:26.296] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:26.414] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:28.411] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:28.529] Modbusm(): << 01 03 02 55 55 47 2B (50 ms)
+[16:17:28.529] Optics: command canceled, code: ERROR.
+[16:17:28.536] opticsProcess: error at OSTAT__WORK_CONF_WRITE_WAIT!
+[16:17:28.542] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:17:28.655] Modbusm(): << 01 03 02 01 01 78 14 (50 ms)
+[16:17:28.655] Optics (fsm) state register: 0x101
+[16:17:28.662] skipping fault configuration...
+[16:17:28.663] >>> E mode: infinite
+[16:17:28.666] ### E (154) started, file_id: 6480 ...
+[16:17:28.666] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:17:28.738] PBUF_POOL: 64/67 used, avail:128
+[16:17:28.782] Modbusm(): << 01 03 02 01 01 78 14 (50 ms)
+[16:17:28.787] Optics (fsm) state register: 0x101
+[16:17:28.789] Optics is not ready, wait...
+[16:17:28.796] Modbusm(): >> 01 10 04 08 00 06 0C 00 01 00 00 00 05 00 00 00 06 00 00 FE 2D
+[16:17:28.913] Modbusm(): << 01 10 04 08 00 06 C0 F9 (50 ms)
+[16:17:28.918] Optics: starting check proc (0xEEEE)...
+[16:17:28.923] Optics: starting reading untill success (wait for 0x0000)...
+[16:17:28.925] Modbusm(): >> 01 10 03 EA 00 01 02 EE EE 4E 76
+[16:17:29.027] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:17:29.043] Optics: writing reg: ok...
+[16:17:29.043] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:17:29.155] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[16:17:29.663] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:17:29.780] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:17:29.780] Optics: reading until success.
+[16:17:29.786] Optics: reading reg: ok. (complete)
+[16:17:29.790] Optics: starting write command, code: MEASURE_CONFIG...
+[16:17:29.794] Modbusm(): >> 01 10 03 EA 00 01 02 33 77 D7 4C
+[16:17:29.910] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:17:29.910] Optics: writing command: ok...
+[16:17:29.918] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:30.031] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:17:32.026] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:32.137] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:32.137] Optics: command accepted.
+[16:17:33.734] PBUF_POOL: 64/67 used, avail:128
+[16:17:34.145] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:34.267] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:36.267] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:36.384] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:38.382] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:38.499] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:38.729] PBUF_POOL: 64/67 used, avail:128
+[16:17:40.496] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:40.615] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:42.607] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:42.718] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:43.720] PBUF_POOL: 64/67 used, avail:128
+[16:17:44.724] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:44.840] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:46.826] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:46.958] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:48.719] PBUF_POOL: 64/67 used, avail:128
+[16:17:48.954] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:49.066] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:51.059] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:51.186] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:53.188] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:53.304] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:53.713] PBUF_POOL: 64/67 used, avail:128
+[16:17:55.292] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:55.421] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:57.418] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:57.536] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:17:58.708] PBUF_POOL: 64/67 used, avail:128
+[16:17:59.532] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:17:59.653] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:01.650] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:01.768] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:03.704] PBUF_POOL: 64/67 used, avail:128
+[16:18:03.759] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:03.884] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:05.880] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:05.998] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:07.996] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:08.110] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:08.684] PBUF_POOL: 64/67 used, avail:128
+[16:18:10.111] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:10.212] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:12.226] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:12.344] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:13.693] PBUF_POOL: 64/67 used, avail:128
+[16:18:14.342] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:14.456] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:16.446] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:16.574] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:18.566] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:18.689] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:18.692] PBUF_POOL: 64/67 used, avail:128
+[16:18:20.684] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:20.804] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:22.801] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:22.916] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:23.681] PBUF_POOL: 64/67 used, avail:128
+[16:18:24.907] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:25.034] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:27.032] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:27.147] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:28.678] PBUF_POOL: 64/67 used, avail:128
+[16:18:29.147] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:29.268] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:31.265] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:31.379] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:33.369] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:33.497] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:33.672] PBUF_POOL: 64/67 used, avail:128
+[16:18:35.496] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:35.613] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:37.609] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:37.729] Modbusm(): << 01 03 02 55 55 47 2B (50 ms)
+[16:18:37.731] Optics: command canceled, code: ERROR.
+[16:18:37.737] opticsProcess: error at OSTAT__WORK_CONF_WRITE_WAIT!
+[16:18:37.740] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:18:37.838] Modbusm(): << 01 03 02 01 01 78 14 (50 ms)
+[16:18:37.854] Optics (fsm) state register: 0x101
+[16:18:37.854] skipping fault configuration...
+[16:18:37.854] >>> E mode: infinite
+[16:18:37.854] ### E (155) started, file_id: 6480 ...
+[16:18:37.854] Modbusm(): >> 01 03 03 E8 00 01 04 7A
+[16:18:37.984] Modbusm(): << 01 03 02 01 01 78 14 (50 ms)
+[16:18:37.984] Optics (fsm) state register: 0x101
+[16:18:37.984] Optics is not ready, wait...
+[16:18:37.998] Modbusm(): >> 01 10 04 08 00 06 0C 00 01 00 00 00 01 00 00 00 02 00 00 FA 2C
+[16:18:38.110] Modbusm(): << 01 10 04 08 00 06 C0 F9 (50 ms)
+[16:18:38.110] Optics: starting check proc (0xEEEE)...
+[16:18:38.120] Optics: starting reading untill success (wait for 0x0000)...
+[16:18:38.126] Modbusm(): >> 01 10 03 EA 00 01 02 EE EE 4E 76
+[16:18:38.243] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:18:38.243] Optics: writing reg: ok...
+[16:18:38.251] Modbusm(): >> 01 03 03 ED 00 01 14 7B
+[16:18:38.365] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:18:38.365] Optics: reading until success.
+[16:18:38.371] Optics: reading reg: ok. (complete)
+[16:18:38.376] Optics: starting write command, code: MEASURE_CONFIG...
+[16:18:38.379] Modbusm(): >> 01 10 03 EA 00 01 02 33 77 D7 4C
+[16:18:38.495] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[16:18:38.495] Optics: writing command: ok...
+[16:18:38.495] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:38.604] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[16:18:38.668] PBUF_POOL: 64/67 used, avail:128
+[16:18:40.610] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:40.731] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:40.734] Optics: command accepted.
+[16:18:42.729] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:42.846] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:43.655] PBUF_POOL: 64/67 used, avail:128
+[16:18:44.844] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:44.962] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:46.951] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:47.062] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:48.658] PBUF_POOL: 64/67 used, avail:128
+[16:18:49.071] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:49.191] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:51.189] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:51.307] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:53.303] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:53.421] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:53.653] PBUF_POOL: 64/67 used, avail:128
+[16:18:55.419] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:55.537] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:57.525] Modbusm(): >> 01 03 03 EC 00 01 45 BB
+[16:18:57.653] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[16:18:58.634] PBUF_POOL: 64/67 used, avail:128

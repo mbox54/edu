@@ -1,0 +1,510 @@
+[10:14:50.470] E: Reflekt complete (elapsed time: 2191 ms).
+[10:14:50.471] (Pts = 5942, Sums = 65997, Lsr_T = 30 us)
+[10:14:50.477] Optics: starting reading untill answer (wait for 5000 ms)...
+[10:14:50.485] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:14:50.615] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[10:14:50.631] Optics (fsm) state register: 0x3
+[10:14:50.679] E: Freq set 10968 MHz (last: 11000)... OK
+[10:14:50.679] E: Reflekt start (estimated time: 1979 ms).
+[10:14:52.857] E: Reflekt complete (elapsed time: 2190 ms).
+[10:14:52.873] (Pts = 5942, Sums = 65997, Lsr_T = 30 us)
+[10:14:52.877] Optics: starting reading untill answer (wait for 5000 ms)...
+[10:14:52.877] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:14:53.001] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[10:14:53.001] Optics (fsm) state register: 0x3
+[10:14:53.049] E: Freq set 10976 MHz (last: 11000)... OK
+[10:14:53.049] E: Reflekt start (estimated time: 1979 ms).
+[10:14:53.497] TCP: Connected (remote 192.168.0.10:40501)
+[10:14:53.522] TCP: connection rewrite option called.
+[10:14:53.527] TCP: active connection has been reseted and cleared!
+[10:14:53.532] TCP: Note: this connection is also reseted!
+[10:14:53.532] TCP: Aborted.
+[10:14:53.648] PBUF_POOL: 64/66 used, avail:128
+[10:14:54.653] [10:14:55.243] E: Reflekt complete (elapsed time: 2192 ms).
+[10:14:55.243] (Pts = 5942, Sums = 65997, Lsr_T = 30 us)
+[10:14:55.259] Optics: starting reading untill answer (wait for 5000 ms)...
+[10:14:55.259] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:14:55.371] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[10:14:55.371] Optics (fsm) state register: 0x3
+[10:14:55.418] E: Freq set 10984 MHz (last: 11000)... OK
+[10:14:55.418] E: Reflekt start (estimated time: 1979 ms).
+[10:14:57.525] TCP: Connected (remote 192.168.0.10:40501)
+[10:14:57.541] TCP: connection rewrite option called.
+[10:14:57.541] TCP: active connection has been reseted and cleared!
+[10:14:57.557] TCP: Note: this connection is also reseted!
+[10:14:57.557] TCP: Aborted.
+[10:14:57.620] E: Reflekt complete (elapsed time: 2196 ms).
+[10:14:57.620] (Pts = 5942, Sums = 65997, Lsr_T = 30 us)
+[10:14:57.636] Optics: starting reading untill answer (wait for 5000 ms)...
+[10:14:57.636] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:14:57.748] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[10:14:57.748] Optics (fsm) state register: 0x3
+[10:14:57.796] E: Freq set 10992 MHz (last: 11000)... OK
+[10:14:57.796] E: Reflekt start (estimated time: 1979 ms).
+[10:14:58.649] PBUF_POOL: 64/66 used, avail:128
+[10:14:59.660] [10:14:59.993] E: Reflekt complete (elapsed time: 2190 ms).
+[10:14:59.997] (Pts = 5942, Sums = 65997, Lsr_T = 30 us)
+[10:15:00.006] Optics: starting reading untill answer (wait for 5000 ms)...
+[10:15:00.006] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:15:00.111] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[10:15:00.127] Optics (fsm) state register: 0x3
+[10:15:00.174] E: Freq set 11000 MHz (last: 11000)... OK
+[10:15:00.174] E: Reflekt start (estimated time: 1979 ms).
+[10:15:01.547] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:01.547] TCP: connection rewrite option called.
+[10:15:01.547] TCP: active connection has been reseted and cleared!
+[10:15:01.559] TCP: Note: this connection is also reseted!
+[10:15:01.559] TCP: Aborted.
+[10:15:02.363] E: Reflekt complete (elapsed time: 2190 ms).
+[10:15:02.369] (Pts = 5942, Sums = 65997, Lsr_T = 30 us)
+[10:15:02.376] Optics: starting reading untill answer (wait for 5000 ms)...
+[10:15:02.378] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:15:02.492] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[10:15:02.496] Optics (fsm) state register: 0x3
+[10:15:02.498] E: number (25) is finished...
+[10:15:02.503] ########################################
+[10:15:02.503] 
+[10:15:02.504] >>> E mode: infinite
+[10:15:02.509] ### E (26) started, file_id: 6425 ...
+[10:15:02.511] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:15:02.623] Modbusm(): << 01 03 02 00 03 F8 45 (50 ms)
+[10:15:02.623] Optics (fsm) state register: 0x3
+[10:15:02.623] Optics is froze, do unfroze...
+[10:15:02.623] Optics: starting check proc (0xEEEE)...
+[10:15:02.639] Optics: starting reading untill success (wait for 0x0000)...
+[10:15:02.642] Modbusm(): >> 01 10 03 EA 00 01 02 EE EE 4E 76 
+[10:15:02.750] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[10:15:02.750] Optics: writing reg: ok...
+[10:15:02.766] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:15:02.878] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[10:15:03.373] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:15:03.484] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[10:15:03.642] PBUF_POOL: 64/66 used, avail:128
+[10:15:03.981] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:15:04.108] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[10:15:04.108] Optics: reading until success.
+[10:15:04.108] Optics: reading reg: ok. (complete)
+[10:15:04.108] Optics: starting write command, code: FROZE_EXIT...
+[10:15:04.124] Modbusm(): >> 01 10 03 EA 00 01 02 55 AE 3D 76 
+[10:15:04.235] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[10:15:04.235] Optics: writing command: ok...
+[10:15:04.251] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:04.362] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[10:15:05.544] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:05.557] TCP: connection rewrite option called.
+[10:15:05.557] TCP: active connection has been reseted and cleared!
+[10:15:05.557] TCP: Note: this connection is also reseted!
+[10:15:05.557] TCP: Aborted.
+[10:15:06.360] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:06.470] Modbusm(): << 01 03 02 11 11 74 18 (50 ms)
+[10:15:06.480] Optics: command complete!
+[10:15:06.480] opticsProcess: device unfroze successfully.
+[10:15:06.480] Modbusm(): >> 01 10 04 08 00 06 0C 00 01 00 00 00 03 00 00 00 04 00 00 39 ED 
+[10:15:06.608] Modbusm(): << 01 10 04 08 00 06 C0 F9 (50 ms)
+[10:15:06.623] Optics: starting check proc (0xEEEE)...
+[10:15:06.623] Optics: starting reading untill success (wait for 0x0000)...
+[10:15:06.623] Modbusm(): >> 01 10 03 EA 00 01 02 EE EE 4E 76 
+[10:15:06.735] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[10:15:06.751] Optics: writing reg: ok...
+[10:15:06.751] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:15:06.863] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[10:15:07.357] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:15:07.483] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[10:15:07.976] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:15:08.087] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[10:15:08.103] Optics: reading until success.
+[10:15:08.103] Optics: reading reg: ok. (complete)
+[10:15:08.111] Optics: starting write command, code: MEASURE_CONFIG...
+[10:15:08.115] Modbusm(): >> 01 10 03 EA 00 01 02 33 77 D7 4C 
+[10:15:08.231] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[10:15:08.231] Optics: writing command: ok...
+[10:15:08.239] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:08.352] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[10:15:08.639] PBUF_POOL: 64/66 used, avail:128
+[10:15:09.550] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:09.587] TCP: connection rewrite option called.
+[10:15:09.598] TCP: active connection has been reseted and cleared!
+[10:15:09.601] TCP: Note: this connection is also reseted!
+[10:15:09.601] TCP: Aborted.
+[10:15:10.346] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:10.458] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:10.458] Optics: command accepted.
+[10:15:12.465] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:12.577] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:13.590] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:13.590] TCP: connection rewrite option called.
+[10:15:13.599] TCP: active connection has been reseted and cleared!
+[10:15:13.599] TCP: Note: this connection is also reseted!
+[10:15:13.599] TCP: Aborted.
+[10:15:13.631] PBUF_POOL: 64/66 used, avail:128
+[10:15:14.580] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:14.700] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:16.701] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:16.818] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:17.583] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:17.583] TCP: connection rewrite option called.
+[10:15:17.599] TCP: active connection has been reseted and cleared!
+[10:15:17.599] TCP: Note: this connection is also reseted!
+[10:15:17.599] TCP: Aborted.
+[10:15:18.601] [10:15:18.629] PBUF_POOL: 64/66 used, avail:128
+[10:15:18.810] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:18.921] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:20.927] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:21.040] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:21.597] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:21.597] TCP: connection rewrite option called.
+[10:15:21.613] TCP: active connection has been reseted and cleared!
+[10:15:21.613] TCP: Note: this connection is also reseted!
+[10:15:21.613] TCP: Aborted.
+[10:15:22.614] [10:15:23.044] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:23.163] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:23.615] PBUF_POOL: 64/66 used, avail:128
+[10:15:24.622] [10:15:25.161] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:25.275] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:25.602] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:25.608] TCP: connection rewrite option called.
+[10:15:25.613] TCP: active connection has been reseted and cleared!
+[10:15:25.617] TCP: Note: this connection is also reseted!
+[10:15:25.618] TCP: Aborted.
+[10:15:26.630] [10:15:27.265] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:27.393] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:28.619] PBUF_POOL: 64/66 used, avail:128
+[10:15:29.391] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:29.507] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:29.616] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:29.623] TCP: connection rewrite option called.
+[10:15:29.629] TCP: active connection has been reseted and cleared!
+[10:15:29.633] TCP: Note: this connection is also reseted!
+[10:15:29.634] TCP: Aborted.
+[10:15:30.650] [10:15:31.492] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:31.620] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:33.611] PBUF_POOL: 64/66 used, avail:128
+[10:15:33.620] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:33.632] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:33.635] TCP: connection rewrite option called.
+[10:15:33.640] TCP: active connection has been reseted and cleared!
+[10:15:33.642] TCP: Note: this connection is also reseted!
+[10:15:33.644] TCP: Aborted.
+[10:15:33.736] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:35.728] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:35.840] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:37.643] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:37.648] TCP: connection rewrite option called.
+[10:15:37.655] TCP: active connection has been reseted and cleared!
+[10:15:37.655] TCP: Note: this connection is also reseted!
+[10:15:37.657] TCP: Aborted.
+[10:15:37.846] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:37.957] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:38.608] PBUF_POOL: 64/66 used, avail:128
+[10:15:39.612] [10:15:39.967] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:40.085] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:41.642] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:41.658] TCP: connection rewrite option called.
+[10:15:41.658] TCP: active connection has been reseted and cleared!
+[10:15:41.658] TCP: Note: this connection is also reseted!
+[10:15:41.658] TCP: Aborted.
+[10:15:42.074] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:42.185] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:43.601] PBUF_POOL: 64/66 used, avail:128
+[10:15:44.188] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:44.314] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:45.655] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:45.655] TCP: connection rewrite option called.
+[10:15:45.665] TCP: active connection has been reseted and cleared!
+[10:15:45.665] TCP: Note: this connection is also reseted!
+[10:15:45.665] TCP: Aborted.
+[10:15:46.312] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:46.428] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:48.419] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:48.546] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:48.596] PBUF_POOL: 64/66 used, avail:128
+[10:15:49.611] [10:15:49.658] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:49.658] TCP: connection rewrite option called.
+[10:15:49.674] TCP: active connection has been reseted and cleared!
+[10:15:49.674] TCP: Note: this connection is also reseted!
+[10:15:49.674] TCP: Aborted.
+[10:15:50.533] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:50.660] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:52.657] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:52.773] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:53.577] PBUF_POOL: 64/66 used, avail:128
+[10:15:53.664] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:53.673] TCP: connection rewrite option called.
+[10:15:53.673] TCP: active connection has been reseted and cleared!
+[10:15:53.673] TCP: Note: this connection is also reseted!
+[10:15:53.673] TCP: Aborted.
+[10:15:54.679] [10:15:54.774] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:54.889] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:56.889] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:56.993] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:15:57.662] TCP: Connected (remote 192.168.0.10:40501)
+[10:15:57.662] TCP: connection rewrite option called.
+[10:15:57.678] TCP: active connection has been reseted and cleared!
+[10:15:57.678] TCP: Note: this connection is also reseted!
+[10:15:57.678] TCP: Aborted.
+[10:15:58.587] PBUF_POOL: 64/66 used, avail:128
+[10:15:59.003] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:15:59.120] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:01.109] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:01.225] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:01.669] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:01.669] TCP: connection rewrite option called.
+[10:16:01.669] TCP: active connection has been reseted and cleared!
+[10:16:01.682] TCP: Note: this connection is also reseted!
+[10:16:01.682] TCP: Aborted.
+[10:16:02.686] [10:16:03.234] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:03.348] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:03.583] PBUF_POOL: 64/66 used, avail:128
+[10:16:04.589] [10:16:05.346] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:05.466] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:05.679] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:05.679] TCP: connection rewrite option called.
+[10:16:05.691] TCP: active connection has been reseted and cleared!
+[10:16:05.691] TCP: Note: this connection is also reseted!
+[10:16:05.691] TCP: Aborted.
+[10:16:06.695] [10:16:07.456] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:07.590] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:08.571] PBUF_POOL: 64/66 used, avail:128
+[10:16:09.575] [10:16:09.585] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:09.687] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:09.698] TCP: connection rewrite option called.
+[10:16:09.702] TCP: active connection has been reseted and cleared!
+[10:16:09.707] TCP: Note: this connection is also reseted!
+[10:16:09.707] TCP: Aborted.
+[10:16:09.709] Modbusm(): << 01 03 02 AA AA 46 9B (55 ms)
+[10:16:11.695] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:11.824] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:13.572] PBUF_POOL: 64/66 used, avail:128
+[10:16:13.705] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:13.710] TCP: connection rewrite option called.
+[10:16:13.715] TCP: active connection has been reseted and cleared!
+[10:16:13.716] TCP: Note: this connection is also reseted!
+[10:16:13.718] TCP: Aborted.
+[10:16:13.811] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:13.938] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:15.929] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:16.057] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:17.697] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:17.713] TCP: connection rewrite option called.
+[10:16:17.730] TCP: active connection has been reseted and cleared!
+[10:16:17.733] TCP: Note: this connection is also reseted!
+[10:16:17.733] TCP: Aborted.
+[10:16:18.057] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:18.175] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:18.563] PBUF_POOL: 64/66 used, avail:128
+[10:16:19.577] [10:16:20.171] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:20.289] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:21.718] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:21.734] TCP: connection rewrite option called.
+[10:16:21.734] TCP: active connection has been reseted and cleared!
+[10:16:21.734] TCP: Note: this connection is also reseted!
+[10:16:21.749] TCP: Aborted.
+[10:16:22.276] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:22.403] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:23.548] PBUF_POOL: 64/66 used, avail:128
+[10:16:24.392] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:24.519] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:25.734] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:25.736] TCP: connection rewrite option called.
+[10:16:25.745] TCP: active connection has been reseted and cleared!
+[10:16:25.745] TCP: Note: this connection is also reseted!
+[10:16:25.745] TCP: Aborted.
+[10:16:26.520] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:26.638] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:28.548] PBUF_POOL: 64/66 used, avail:128
+[10:16:28.627] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:28.744] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:29.725] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:29.741] TCP: connection rewrite option called.
+[10:16:29.741] TCP: active connection has been reseted and cleared!
+[10:16:29.741] TCP: Note: this connection is also reseted!
+[10:16:29.741] TCP: Aborted.
+[10:16:30.742] [10:16:30.750] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:30.855] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:32.866] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:32.982] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:33.543] PBUF_POOL: 64/66 used, avail:128
+[10:16:33.751] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:33.751] TCP: connection rewrite option called.
+[10:16:33.767] TCP: active connection has been reseted and cleared!
+[10:16:33.767] TCP: Note: this connection is also reseted!
+[10:16:33.767] TCP: Aborted.
+[10:16:34.782] [10:16:34.974] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:35.101] Modbusm(): << 01 03 02 55 55 47 2B (50 ms)
+[10:16:35.101] Optics: command canceled, code: ERROR.
+[10:16:35.117] opticsProcess: error at OSTAT__WORK_CONF_WRITE_WAIT!
+[10:16:35.117] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:16:35.228] Modbusm(): << 01 03 02 01 01 78 14 (50 ms)
+[10:16:35.228] Optics (fsm) state register: 0x101
+[10:16:35.228] skipping fault configuration...
+[10:16:35.228] >>> E mode: infinite
+[10:16:35.244] ### E (27) started, file_id: 6425 ...
+[10:16:35.244] Modbusm(): >> 01 03 03 E8 00 01 04 7A 
+[10:16:35.356] Modbusm(): << 01 03 02 01 01 78 14 (50 ms)
+[10:16:35.356] Optics (fsm) state register: 0x101
+[10:16:35.356] Optics is not ready, wait...
+[10:16:35.372] Modbusm(): >> 01 10 04 08 00 06 0C 00 01 00 00 00 05 00 00 00 06 00 00 FE 2D 
+[10:16:35.484] Modbusm(): << 01 10 04 08 00 06 C0 F9 (50 ms)
+[10:16:35.484] Optics: starting check proc (0xEEEE)...
+[10:16:35.500] Optics: starting reading untill success (wait for 0x0000)...
+[10:16:35.500] Modbusm(): >> 01 10 03 EA 00 01 02 EE EE 4E 76 
+[10:16:35.622] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[10:16:35.626] Optics: writing reg: ok...
+[10:16:35.629] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:16:35.742] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[10:16:36.232] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:16:36.360] Modbusm(): << 01 03 02 00 01 79 84 (50 ms)
+[10:16:36.857] Modbusm(): >> 01 03 03 ED 00 01 14 7B 
+[10:16:36.975] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[10:16:36.980] Optics: reading until success.
+[10:16:36.983] Optics: reading reg: ok. (complete)
+[10:16:36.988] Optics: starting write command, code: MEASURE_CONFIG...
+[10:16:36.991] Modbusm(): >> 01 10 03 EA 00 01 02 33 77 D7 4C 
+[10:16:37.106] Modbusm(): << 01 10 03 EA 00 01 20 79 (50 ms)
+[10:16:37.111] Optics: writing command: ok...
+[10:16:37.111] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:37.227] Modbusm(): << 01 03 02 00 00 B8 44 (50 ms)
+[10:16:37.760] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:37.768] TCP: connection rewrite option called.
+[10:16:37.771] TCP: active connection has been reseted and cleared!
+[10:16:37.774] TCP: Note: this connection is also reseted!
+[10:16:37.774] TCP: Aborted.
+[10:16:38.548] PBUF_POOL: 64/66 used, avail:128
+[10:16:39.216] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:39.328] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:39.344] Optics: command accepted.
+[10:16:41.340] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:41.456] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:41.761] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:41.761] TCP: connection rewrite option called.
+[10:16:41.761] TCP: active connection has been reseted and cleared!
+[10:16:41.761] TCP: Note: this connection is also reseted!
+[10:16:41.776] TCP: Aborted.
+[10:16:42.780] [10:16:43.455] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:43.543] PBUF_POOL: 64/66 used, avail:128
+[10:16:43.572] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:45.568] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:45.679] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:45.759] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:45.775] TCP: connection rewrite option called.
+[10:16:45.790] TCP: active connection has been reseted and cleared!
+[10:16:45.790] TCP: Note: this connection is also reseted!
+[10:16:45.790] TCP: Aborted.
+[10:16:46.806] [10:16:47.681] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:47.793] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:48.536] PBUF_POOL: 64/66 used, avail:128
+[10:16:49.545] [10:16:49.794] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:49.801] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:49.807] TCP: connection rewrite option called.
+[10:16:49.812] TCP: active connection has been reseted and cleared!
+[10:16:49.817] TCP: Note: this connection is also reseted!
+[10:16:49.817] TCP: Aborted.
+[10:16:49.918] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:51.916] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:52.034] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:53.531] PBUF_POOL: 64/66 used, avail:128
+[10:16:53.820] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:53.825] TCP: connection rewrite option called.
+[10:16:53.831] TCP: active connection has been reseted and cleared!
+[10:16:53.831] TCP: Note: this connection is also reseted!
+[10:16:53.832] TCP: Aborted.
+[10:16:54.024] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:54.137] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:56.145] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:56.262] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:57.824] TCP: Connected (remote 192.168.0.10:40501)
+[10:16:57.825] TCP: connection rewrite option called.
+[10:16:57.825] TCP: active connection has been reseted and cleared!
+[10:16:57.841] TCP: Note: this connection is also reseted!
+[10:16:57.841] TCP: Aborted.
+[10:16:58.261] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:16:58.367] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:16:58.526] PBUF_POOL: 64/66 used, avail:128
+[10:16:59.532] [10:17:00.360] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:00.487] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:01.829] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:01.839] TCP: connection rewrite option called.
+[10:17:01.839] TCP: active connection has been reseted and cleared!
+[10:17:01.839] TCP: Note: this connection is also reseted!
+[10:17:01.839] TCP: Aborted.
+[10:17:02.479] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:02.622] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:03.515] PBUF_POOL: 64/66 used, avail:128
+[10:17:04.518] [10:17:04.615] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:04.726] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:05.826] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:05.850] TCP: connection rewrite option called.
+[10:17:05.856] TCP: active connection has been reseted and cleared!
+[10:17:05.859] TCP: Note: this connection is also reseted!
+[10:17:05.859] TCP: Aborted.
+[10:17:06.733] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:06.845] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:08.514] PBUF_POOL: 64/66 used, avail:128
+[10:17:08.848] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:08.963] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:09.832] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:09.848] TCP: connection rewrite option called.
+[10:17:09.865] TCP: active connection has been reseted and cleared!
+[10:17:09.865] TCP: Note: this connection is also reseted!
+[10:17:09.865] TCP: Aborted.
+[10:17:10.880] [10:17:10.960] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:11.072] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:13.080] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:13.196] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:13.506] PBUF_POOL: 64/66 used, avail:128
+[10:17:13.861] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:13.861] TCP: connection rewrite option called.
+[10:17:13.874] TCP: active connection has been reseted and cleared!
+[10:17:13.874] TCP: Note: this connection is also reseted!
+[10:17:13.874] TCP: Aborted.
+[10:17:14.884] [10:17:15.187] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:15.314] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:17.302] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:17.429] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:17.860] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:17.860] TCP: connection rewrite option called.
+[10:17:17.876] TCP: active connection has been reseted and cleared!
+[10:17:17.876] TCP: Note: this connection is also reseted!
+[10:17:17.881] TCP: Aborted.
+[10:17:18.507] PBUF_POOL: 64/66 used, avail:128
+[10:17:19.418] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:19.544] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:21.533] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:21.658] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:21.868] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:21.868] TCP: connection rewrite option called.
+[10:17:21.884] TCP: active connection has been reseted and cleared!
+[10:17:21.884] TCP: Note: this connection is also reseted!
+[10:17:21.884] TCP: Aborted.
+[10:17:22.891] [10:17:23.502] PBUF_POOL: 64/66 used, avail:128
+[10:17:23.654] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:23.774] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:25.767] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:25.885] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:25.898] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:25.903] TCP: connection rewrite option called.
+[10:17:25.909] TCP: active connection has been reseted and cleared!
+[10:17:25.909] TCP: Note: this connection is also reseted!
+[10:17:25.911] TCP: Aborted.
+[10:17:26.914] [10:17:27.886] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:28.004] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:28.495] PBUF_POOL: 64/66 used, avail:128
+[10:17:29.496] [10:17:29.904] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:29.917] TCP: connection rewrite option called.
+[10:17:29.922] TCP: active connection has been reseted and cleared!
+[10:17:29.927] TCP: Note: this connection is also reseted!
+[10:17:29.927] TCP: Aborted.
+[10:17:30.002] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:30.117] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:32.114] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:32.240] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:33.482] PBUF_POOL: 64/66 used, avail:128
+[10:17:33.920] TCP: Connected (remote 192.168.0.10:40501)
+[10:17:33.925] TCP: connection rewrite option called.
+[10:17:33.930] TCP: active connection has been reseted and cleared!
+[10:17:33.930] TCP: Note: this connection is also reseted!
+[10:17:33.932] TCP: Aborted.
+[10:17:34.230] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:34.342] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
+[10:17:36.354] Modbusm(): >> 01 03 03 EC 00 01 45 BB 
+[10:17:36.472] Modbusm(): << 01 03 02 AA AA 46 9B (50 ms)
